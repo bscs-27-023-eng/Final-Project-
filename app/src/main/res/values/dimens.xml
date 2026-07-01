@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="card_corner_radius">12dp</dimen>
+    <dimen name="card_elevation">2dp</dimen>
+    <dimen name="accent_bar_width">4dp</dimen>
+    <dimen name="thumbnail_size">72dp</dimen>
+    <dimen name="bubble_size">60dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="content_padding">16dp</dimen>
+    <dimen name="content_padding_small">8dp</dimen>
+    <dimen name="waveform_height">80dp</dimen>
+</resources>

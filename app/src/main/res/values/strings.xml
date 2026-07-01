@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EchoLens</string>
+
+    <!-- Notification -->
+    <string name="notification_listening">Listening in background…</string>
+    <string name="capture_now">Capture Now</string>
+    <string name="bubble_active">Bubble is active — double-tap to capture</string>
+    <string name="nearby_memory_title">Memory nearby</string>
+    <string name="nearby_memory_subtitle">You captured something here before. Tap to remember.</string>
+
+    <!-- Onboarding -->
+    <string name="get_started">Get Started</string>
+    <string name="next">Next</string>
+    <string name="grant_permissions">Grant permissions to continue</string>
+
+    <!-- Home -->
+    <string name="home_title">EchoLens</string>
+    <string name="empty_home_title">No echoes yet</string>
+    <string name="empty_home_subtitle">Double-tap the floating bubble when something important is said</string>
+    <string name="transcribing">Transcribing audio…</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search your memories…</string>
+    <string name="search_hint_title">Search your echoes</string>
+    <string name="search_hint_subtitle">Try "what the doctor said" or "restaurant friend recommended"</string>
+    <string name="no_results_title">No results found</string>
+    <string name="no_results_subtitle">No echoes matched "%s"</string>
+
+    <!-- Detail -->
+    <string name="transcript_hint">No transcript yet — try retranscribing</string>
+    <string name="transcription_failed">Could not transcribe audio</string>
+    <string name="open_in_maps">Open in Maps</string>
+    <string name="add_person">Add person</string>
+    <string name="add">Add</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="share_echo">Share echo</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_echo_title">Delete this echo?</string>
+    <string name="delete_echo_message">This will permanently delete the audio, photo, and transcript.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="auto_transcribe_title">Auto-transcribe</string>
+    <string name="auto_transcribe_subtitle">Automatically convert audio to text after capturing (requires internet)</string>
+    <string name="show_bubble_title">Show floating bubble</string>
+    <string name="show_bubble_subtitle">Always-visible shortcut to capture echoes from any screen</string>
+    <string name="clear_all_title">Clear all echoes?</string>
+    <string name="clear_all_message">This will permanently delete all your echoes, audio files, and photos.</string>
+    <string name="clear_all">Clear all</string>
+    <string name="cleared_success">All echoes cleared</string>
+    <string name="danger_zone">Danger zone</string>
+</resources>

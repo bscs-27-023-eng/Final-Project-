@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors (used as fallbacks when dynamic color unavailable) -->
+    <color name="color_primary">#6750A4</color>
+    <color name="color_primary_variant">#7965AF</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_secondary">#625B71</color>
+    <color name="color_on_secondary">#FFFFFF</color>
+    <color name="color_background">#FFFBFE</color>
+    <color name="color_surface">#FFFBFE</color>
+    <color name="color_on_surface">#1C1B1F</color>
+    <color name="color_surface_variant">#E7E0EC</color>
+    <color name="color_outline">#79747E</color>
+
+    <!-- Category accent colors -->
+    <color name="color_cat_general">#6750A4</color>
+    <color name="color_cat_personal">#B5294E</color>
+    <color name="color_cat_work">#006C51</color>
+    <color name="color_cat_health">#B45309</color>
+    <color name="color_cat_food">#0369A1</color>
+
+    <!-- Bubble -->
+    <color name="color_bubble_bg">#6750A4</color>
+    <color name="color_bubble_icon">#FFFFFF</color>
+</resources>
